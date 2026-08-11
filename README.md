@@ -31,14 +31,14 @@ Each notebook lists its objectives, data sources, and outputs at the top.
 
 **Run the notebooks in order:**
 
-\```bash
+```
 jupyter notebook notebooks/01_gee_glacier_climate_data.ipynb
-\```
+```
 
 Repeat for `02`, `03`.
 
 ## Results
-For the full analysis and findings, see the [project writeup](https://app.notion.com/p/Predicting-Streamflow-from-Glacier-Retreat-Remote-Sensing-on-the-Nooksack-River-38262cacc0f1809ead96d39273ce3fff).
+For the full analysis and findings, see the [project writeup](https://michelle-kearney.notion.site/Predicting-Streamflow-from-Glacier-Retreat-Remote-Sensing-on-the-Nooksack-River-38262cacc0f1809ead96d39273ce3fff?pvs=74).
 
 
 ## 📝 Author
